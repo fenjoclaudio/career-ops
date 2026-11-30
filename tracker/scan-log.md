@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-11-30
+Sources checked: 15 (unreachable: no cloud browser, direct fetch failed for SWP, AA, DGAP, adelphi, Rasmussen Global, BMVg, ECFR, Bundestag and LinkedIn, search only. AA vacancy 2803324 and SWP Forschungsassistenz Osteuropa und Eurasien found by search but unreadable, not logged as seen so the next scan retries. Bundeskanzleramt, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey search only, nothing new. Gmail: 4 LinkedIn alerts with 4 new postings. GPPi: no vacancies)
+New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
+Skipped as irrelevant or closed: 6
+Highlights: none
+
 ## 2026-11-27
 Sources checked: 15 (unreachable: individual AA vacancy page 2780870 blocked, but the AA vacancy list loaded and shows no open vacancies. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 3 LinkedIn alerts with 3 new postings. SWP: no new vacancies)
 New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
@@ -119,3 +125,9 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-11-27 | IFSH | Student employee CBWNet project | https://ifsh.de/en/institute/vacancies/details/job/copy-of-student-employee-in-the-cbwnet-project-10-hours-per-week-2217287 | skipped (deadline passed Aug 2025)
 2026-11-27 | IFSH | Student Research Assistant Impact Hub | https://ifsh.de/en/institute/vacancies/details/job/student-research-assistant-m-f-d-at-ifsh-in-the-project-impact-hub-integrated-effectiveness-of-integrated-peace-engagement-35-hours-per-month-2058477 | skipped (deadline passed May 2025)
 2026-11-27 | RCKT | Pflichtpraktikum Consultancy / Public Sector | https://rckt.recruitee.com/o/pflichtpraktikum-consultancy-public-sector-mwd | skipped (communications, full-time 6 months)
+2026-11-30 | Deutsche Börse Group | Mitarbeiter*in Government Relations | https://www.linkedin.com/jobs/view/4487285507/ | skipped (permanent professional role, financial market policy, details unreadable)
+2026-11-30 | inno2grid | Werkstudent*in Infrastrukturentwicklung, Klima & Resilienz | https://www.linkedin.com/jobs/view/4494253484/ | skipped (infrastructure, not target sector)
+2026-11-30 | Kroll | Internship Competition and Regulatory Economics | https://www.linkedin.com/jobs/view/4477718297/ | skipped (competition economics)
+2026-11-30 | Gates Foundation | Senior Program Officer Partnerships EMEEA | https://www.linkedin.com/jobs/view/4495541981/ | skipped (senior role)
+2026-11-30 | Aspen Institute Germany | Student Assistant Digital Policy & International Projects | https://www.aspeninstitute.de/jobs/jobs_digital-shk-digital-policy_de/ | skipped (deadline passed Sep 2026, started Sep 2026)
+2026-11-30 | Berghof Foundation | Student Assistant Regional Peace Support | https://berghof-foundation-operations-ggmbh.jobs.personio.de/job/2593023 | skipped (deadline passed Apr 2026)
