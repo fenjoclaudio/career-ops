@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-01
+Sources checked: 15 (unreachable: no cloud browser. SWP vacancy page, AA vacancy pages 2803324, 2805754 and 2806588, and LinkedIn Cohere posting failed to load, search only. AA vacancy list loaded and shows no open vacancies. SWP karriere page loaded with no listings captured and no internships. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts, 1 new posting)
+New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
+Skipped as irrelevant or not open: 3
+Highlights: none
+
 ## 2026-11-30
 Sources checked: 15 (unreachable: no cloud browser, direct fetch failed for SWP, AA, DGAP, adelphi, Rasmussen Global, BMVg, ECFR, Bundestag and LinkedIn, search only. AA vacancy 2803324 and SWP Forschungsassistenz Osteuropa und Eurasien found by search but unreadable, not logged as seen so the next scan retries. Bundeskanzleramt, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey search only, nothing new. Gmail: 4 LinkedIn alerts with 4 new postings. GPPi: no vacancies)
 New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
@@ -131,3 +137,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-11-30 | Gates Foundation | Senior Program Officer Partnerships EMEEA | https://www.linkedin.com/jobs/view/4495541981/ | skipped (senior role)
 2026-11-30 | Aspen Institute Germany | Student Assistant Digital Policy & International Projects | https://www.aspeninstitute.de/jobs/jobs_digital-shk-digital-policy_de/ | skipped (deadline passed Sep 2026, started Sep 2026)
 2026-11-30 | Berghof Foundation | Student Assistant Regional Peace Support | https://berghof-foundation-operations-ggmbh.jobs.personio.de/job/2593023 | skipped (deadline passed Apr 2026)
+2026-12-01 | Cohere | Government Affairs Lead Germany | https://www.linkedin.com/jobs/view/4495648707/ | skipped (senior professional role, AI industry lobbying)
+2026-12-01 | SWP | Forschungsassistenz Forschungsgruppe Osteuropa und Eurasien | https://www.swp-berlin.org/karriere/stellenangebot/forschungsassistenz-d-m-w-in-der-forschungsgruppe-osteuropa-und-eurasien | skipped (page unreadable twice, not on karriere page, research assistant roles usually require a master's)
+2026-12-01 | Auswärtiges Amt | Vacancy 2803324 | https://www.auswaertiges-amt.de/de/karriere/stellenanzeigen/2803324-2803324 | skipped (page unreadable twice, AA vacancy list shows no open vacancies)
