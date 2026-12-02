@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-02
+Sources checked: 15 (unreachable: no cloud browser. LinkedIn posting pages and adelphi portal failed to load, search only. Tesla posting read from an older copy on ev.careers. SWP karriere page loaded with no listings captured and no internships. GPPi: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, ECFR, GMF search only, nothing new. Gmail: 7 LinkedIn alerts with 5 new postings)
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant or not eligible: 5
+Highlights: none. Tesla Public Policy Internship C (57), full-time in Grünheide, start unknown
+
 ## 2026-12-01
 Sources checked: 15 (unreachable: no cloud browser. SWP vacancy page, AA vacancy pages 2803324, 2805754 and 2806588, and LinkedIn Cohere posting failed to load, search only. AA vacancy list loaded and shows no open vacancies. SWP karriere page loaded with no listings captured and no internships. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts, 1 new posting)
 New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
@@ -140,3 +146,9 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-01 | Cohere | Government Affairs Lead Germany | https://www.linkedin.com/jobs/view/4495648707/ | skipped (senior professional role, AI industry lobbying)
 2026-12-01 | SWP | Forschungsassistenz Forschungsgruppe Osteuropa und Eurasien | https://www.swp-berlin.org/karriere/stellenangebot/forschungsassistenz-d-m-w-in-der-forschungsgruppe-osteuropa-und-eurasien | skipped (page unreadable twice, not on karriere page, research assistant roles usually require a master's)
 2026-12-01 | Auswärtiges Amt | Vacancy 2803324 | https://www.auswaertiges-amt.de/de/karriere/stellenanzeigen/2803324-2803324 | skipped (page unreadable twice, AA vacancy list shows no open vacancies)
+2026-12-02 | Tesla | Public Policy Internship Gigafactory Berlin-Brandenburg | https://www.linkedin.com/jobs/view/4496558282/ | C
+2026-12-02 | ISDC | Junior Researchers | https://www.linkedin.com/jobs/view/4494550422/ | skipped (full-time, master's degree required)
+2026-12-02 | Berliner Verlag | Praktikant Geopolitik Berliner Zeitung | https://www.linkedin.com/jobs/view/4494528705/ | skipped (journalism)
+2026-12-02 | APCO | Consultant or Senior Consultant, Public Affairs and Policy | https://www.linkedin.com/jobs/view/4444332625/ | skipped (professional role, experience required)
+2026-12-02 | Freie Universität Berlin | Stud. Beschäftigte*r HK27 (10020700/26/HK27) | LinkedIn alert 1 Dec 2026 | skipped (university SHK, not target sector)
+2026-12-02 | Universität Bonn CASSIS | Praktikant Henry-Kissinger-Professur 01/27 | https://www.cassis.uni-bonn.de/en/news/internship-henry-kissinger-professorship/ausschr-praktikant-01-27.pdf | skipped (Bonn, not Berlin)
