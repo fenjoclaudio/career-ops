@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-03
+Sources checked: 15 (unreachable: no cloud browser and direct page fetch not available in this run, so every web source was search only. BDI posting page could not be read, evaluated from the LinkedIn alert only. New AA vacancy 2808344 found by search but unreadable, not logged as seen so the next scan retries. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 12 LinkedIn alerts since the last scan with 3 new postings)
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant or not eligible: 2
+Highlights: none. BDI Praktikum Innovation, Sicherheit und Technologie C (61), format and start unknown
+
 ## 2026-12-02
 Sources checked: 15 (unreachable: no cloud browser. LinkedIn posting pages and adelphi portal failed to load, search only. Tesla posting read from an older copy on ev.careers. SWP karriere page loaded with no listings captured and no internships. GPPi: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, ECFR, GMF search only, nothing new. Gmail: 7 LinkedIn alerts with 5 new postings)
 New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
@@ -152,3 +158,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-02 | APCO | Consultant or Senior Consultant, Public Affairs and Policy | https://www.linkedin.com/jobs/view/4444332625/ | skipped (professional role, experience required)
 2026-12-02 | Freie Universität Berlin | Stud. Beschäftigte*r HK27 (10020700/26/HK27) | LinkedIn alert 1 Dec 2026 | skipped (university SHK, not target sector)
 2026-12-02 | Universität Bonn CASSIS | Praktikant Henry-Kissinger-Professur 01/27 | https://www.cassis.uni-bonn.de/en/news/internship-henry-kissinger-professorship/ausschr-praktikant-01-27.pdf | skipped (Bonn, not Berlin)
+2026-12-03 | BDI | Praktikantin/ Praktikant Innovation, Sicherheit und Technologie | https://www.linkedin.com/jobs/view/4494825491/ | C
+2026-12-03 | bved | Senior-Referent Politik/ Bereichsleiter Politik | https://www.linkedin.com/jobs/view/4494817766/ | skipped (senior professional role)
+2026-12-03 | Schaeffler | Public Affairs Expert | https://www.linkedin.com/jobs/view/4495129410/ | skipped (professional role, experience required)
