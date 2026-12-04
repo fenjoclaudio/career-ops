@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-04
+Sources checked: 15 (unreachable: no cloud browser and the LinkedIn page needed approval that was not given, so every web source was search only. IKND posting read from a copy on arbeitnow.com. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 14 LinkedIn alerts in the last 3 days, 3 since the last scan, with 1 new posting)
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant: 1
+Highlights: none. IKND Praktikum Public Affairs D (46), climate lobbying, 1 to 2 months
+
 ## 2026-12-03
 Sources checked: 15 (unreachable: no cloud browser and direct page fetch not available in this run, so every web source was search only. BDI posting page could not be read, evaluated from the LinkedIn alert only. New AA vacancy 2808344 found by search but unreadable, not logged as seen so the next scan retries. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 12 LinkedIn alerts since the last scan with 3 new postings)
 New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
@@ -161,3 +167,5 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-03 | BDI | Praktikantin/ Praktikant Innovation, Sicherheit und Technologie | https://www.linkedin.com/jobs/view/4494825491/ | C
 2026-12-03 | bved | Senior-Referent Politik/ Bereichsleiter Politik | https://www.linkedin.com/jobs/view/4494817766/ | skipped (senior professional role)
 2026-12-03 | Schaeffler | Public Affairs Expert | https://www.linkedin.com/jobs/view/4495129410/ | skipped (professional role, experience required)
+2026-12-04 | Initiative Klimaneutrales Deutschland (IKND) | Praktikant:in Public Affairs & Politische Kommunikation | https://www.linkedin.com/jobs/view/4495153604/ | D
+2026-12-04 | SWP | Sachbearbeiter*in Personal | https://www.swp-berlin.org/karriere/stellenangebot/sachbearbeiterin-personal-d-m-w | skipped (HR)
