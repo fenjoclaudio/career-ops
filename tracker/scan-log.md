@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-07
+Sources checked: 15 (unreachable: no cloud browser and LinkedIn and VDA pages needed approval that was not given, so most web sources were search only. VDA, Christ&Company, FTI and Bosch postings read from copies on job boards. ]init[ posting read directly. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, ECFR, GMF search only, nothing new. GPPi: no vacancies. Gmail: 17 LinkedIn alerts in the last 4 days with 14 new postings)
+New relevant postings: 5 (A: 0, B: 0, C or lower: 5)
+Skipped as irrelevant, senior or closed: 10
+Highlights: none. Best: Christ&Company Associate Defence & Geostrategy C (68), full-time now, worth a speculative ask for the Professional Year. VDA Werkstudent Büro der Präsidentin C (65), start April 2027
+
 ## 2026-12-04
 Sources checked: 15 (unreachable: no cloud browser and the LinkedIn page needed approval that was not given, so every web source was search only. IKND posting read from a copy on arbeitnow.com. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 14 LinkedIn alerts in the last 3 days, 3 since the last scan, with 1 new posting)
 New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
@@ -169,3 +175,17 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-03 | Schaeffler | Public Affairs Expert | https://www.linkedin.com/jobs/view/4495129410/ | skipped (professional role, experience required)
 2026-12-04 | Initiative Klimaneutrales Deutschland (IKND) | Praktikant:in Public Affairs & Politische Kommunikation | https://www.linkedin.com/jobs/view/4495153604/ | D
 2026-12-04 | SWP | Sachbearbeiter*in Personal | https://www.swp-berlin.org/karriere/stellenangebot/sachbearbeiterin-personal-d-m-w | skipped (HR)
+2026-12-07 | Christ&Company | Associate Defence & Geostrategy | https://www.linkedin.com/jobs/view/4496115546/ | C
+2026-12-07 | VDA | Werkstudent im Büro der Präsidentin | https://www.linkedin.com/jobs/view/4498550724/ | C
+2026-12-07 | FTI Consulting | Praktikant Public & Governmental Affairs, Strategic Communications | https://www.linkedin.com/jobs/view/4473986845/ | C
+2026-12-07 | Bosch | Pflichtpraktikum Politik- und Verbandsarbeit Wasserstoff, Energiemärkte | https://www.linkedin.com/jobs/view/4497327261/ | C
+2026-12-07 | ]init[ AG | Werkstudent:in Verteidigung und Resilienz | https://www.linkedin.com/jobs/view/4495486074/ | D
+2026-12-07 | Christ&Company | Senior Consultant Defence & Geostrategy | https://www.linkedin.com/jobs/view/4496111690/ | skipped (senior role)
+2026-12-07 | HD Advanced Technologies | Public Affairs Manager | https://www.linkedin.com/jobs/view/4474327751/ | skipped (professional role, experience required)
+2026-12-07 | 1&1 | (Senior) Public Affairs Manager | https://www.linkedin.com/jobs/view/4496113065/ | skipped (senior role, telecoms)
+2026-12-07 | Compass Lexecon | Intern Energy Practice Berlin | https://www.linkedin.com/jobs/view/4437850001/ | skipped (economic consulting)
+2026-12-07 | Leibniz Association | Studentische Hilfskraft Forschungsgruppe Varieties of Reproduction Regimes | https://www.linkedin.com/jobs/view/4498857436/ | skipped (not target sector)
+2026-12-07 | Leibniz Association (DIW) | Studentische Hilfskraft SOEP | LinkedIn alert 4 Dec 2026 | skipped (survey research, not target sector)
+2026-12-07 | Deutsche ReGas | Kommunikationsmanager | LinkedIn alert 4 Dec 2026 | skipped (corporate communications, professional role)
+2026-12-07 | Bezirksamt Friedrichshain-Kreuzberg | Praktikantinnen / Praktikanten 2026 initiativ | LinkedIn alert 4 Dec 2026 | skipped (local administration, 2026)
+2026-12-07 | ECFR | Working Student Data & Polling | https://ecfr.jobs.personio.com/job/2628601 | skipped (deadline passed Jun 2026)
