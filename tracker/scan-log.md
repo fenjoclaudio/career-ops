@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-08
+Sources checked: 15 (unreachable: no cloud browser, so most web sources were search only. SWP karriere page, GPPi and DGAP internship pages loaded. SWP: only a new IT-Engineer post, no SHK or internships. GPPi, DGAP: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts since the last scan, 1 already seen (Compass Lexecon), 2 new FU Berlin postings)
+New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
+Skipped as irrelevant: 3
+Highlights: none
+
 ## 2026-12-07
 Sources checked: 15 (unreachable: no cloud browser and LinkedIn and VDA pages needed approval that was not given, so most web sources were search only. VDA, Christ&Company, FTI and Bosch postings read from copies on job boards. ]init[ posting read directly. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, ECFR, GMF search only, nothing new. GPPi: no vacancies. Gmail: 17 LinkedIn alerts in the last 4 days with 14 new postings)
 New relevant postings: 5 (A: 0, B: 0, C or lower: 5)
@@ -189,3 +195,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-07 | Deutsche ReGas | Kommunikationsmanager | LinkedIn alert 4 Dec 2026 | skipped (corporate communications, professional role)
 2026-12-07 | Bezirksamt Friedrichshain-Kreuzberg | Praktikantinnen / Praktikanten 2026 initiativ | LinkedIn alert 4 Dec 2026 | skipped (local administration, 2026)
 2026-12-07 | ECFR | Working Student Data & Polling | https://ecfr.jobs.personio.com/job/2628601 | skipped (deadline passed Jun 2026)
+2026-12-08 | Freie Universität Berlin | 2 Positionen Stud. Beschäftigte*r (DM-993) | https://www.linkedin.com/jobs/view/4496436008/ | skipped (university SHK, not target sector)
+2026-12-08 | Freie Universität Berlin | Stud. Beschäftigte*r PuK-Journalistik-SHK 2027 | https://www.linkedin.com/jobs/view/4496430167/ | skipped (journalism research)
+2026-12-08 | SWP | IT-Engineer Server-Betrieb und IT-Sicherheit | https://www.swp-berlin.org/karriere/stellenangebot/it-engineer-d-m-w-server-betrieb-it-sicherheit | skipped (IT)
