@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-09
+Sources checked: 15 (unreachable: no cloud browser and new web fetches needed approval that was not given, so every web source was search only. GIZ postings on unjobs, untalent, getbaito and workingstudentjobs blocked. GIZ Repräsentanz posting confirmed on connecticum.de. GIZ Praktikum Sektorvorhaben Frieden und Sicherheit, Katastrophenrisikomanagement (Berlin) found by search but unreadable, not logged as seen so the next scan retries. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 6 LinkedIn alerts in the last 2 days, 1 already seen (FU DM-993), 3 new postings)
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant: 2
+Highlights: none. GIZ Praktikum Repräsentanz Berlin C (65), likely full-time, start unknown
+
 ## 2026-12-08
 Sources checked: 15 (unreachable: no cloud browser, so most web sources were search only. SWP karriere page, GPPi and DGAP internship pages loaded. SWP: only a new IT-Engineer post, no SHK or internships. GPPi, DGAP: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts since the last scan, 1 already seen (Compass Lexecon), 2 new FU Berlin postings)
 New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
@@ -198,3 +204,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-08 | Freie Universität Berlin | 2 Positionen Stud. Beschäftigte*r (DM-993) | https://www.linkedin.com/jobs/view/4496436008/ | skipped (university SHK, not target sector)
 2026-12-08 | Freie Universität Berlin | Stud. Beschäftigte*r PuK-Journalistik-SHK 2027 | https://www.linkedin.com/jobs/view/4496430167/ | skipped (journalism research)
 2026-12-08 | SWP | IT-Engineer Server-Betrieb und IT-Sicherheit | https://www.swp-berlin.org/karriere/stellenangebot/it-engineer-d-m-w-server-betrieb-it-sicherheit | skipped (IT)
+2026-12-09 | GIZ | Praktikant*in in der Repräsentanz Berlin | https://www.linkedin.com/jobs/view/4499253557/ | C
+2026-12-09 | NABU | Senior-Referent*in Agrarwirtschaft | LinkedIn alert 8 Dec 2026 | skipped (senior role, agriculture)
+2026-12-09 | Fraunhofer IPK | Studentische Hilfskraft graphische Programmierung | LinkedIn alert 8 Dec 2026 | skipped (IT)
