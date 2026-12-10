@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-10
+Sources checked: 15 (unreachable: no cloud browser and new web fetches needed approval that was not given, so every web source was search only. SEFE and GIZ postings evaluated from the LinkedIn alerts only. GIZ Praktikum Sektorvorhaben Frieden und Sicherheit, Katastrophenrisikomanagement still unreadable (unjobs blocked), not logged as seen. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 11 LinkedIn alerts in the last 2 days, 5 already seen, 9 new postings)
+New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
+Skipped as irrelevant: 6
+Highlights: none. GIZ Praktikum globale Gesundheitspolitik C (59), SEFE Werkstudent Regulatory Affairs D (51)
+
 ## 2026-12-09
 Sources checked: 15 (unreachable: no cloud browser and new web fetches needed approval that was not given, so every web source was search only. GIZ postings on unjobs, untalent, getbaito and workingstudentjobs blocked. GIZ Repräsentanz posting confirmed on connecticum.de. GIZ Praktikum Sektorvorhaben Frieden und Sicherheit, Katastrophenrisikomanagement (Berlin) found by search but unreadable, not logged as seen so the next scan retries. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 6 LinkedIn alerts in the last 2 days, 1 already seen (FU DM-993), 3 new postings)
 New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
@@ -207,3 +213,12 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-09 | GIZ | Praktikant*in in der Repräsentanz Berlin | https://www.linkedin.com/jobs/view/4499253557/ | C
 2026-12-09 | NABU | Senior-Referent*in Agrarwirtschaft | LinkedIn alert 8 Dec 2026 | skipped (senior role, agriculture)
 2026-12-09 | Fraunhofer IPK | Studentische Hilfskraft graphische Programmierung | LinkedIn alert 8 Dec 2026 | skipped (IT)
+2026-12-10 | SEFE Securing Energy for Europe | Werkstudent Regulatory Affairs | https://www.linkedin.com/jobs/view/4499845244/ | D
+2026-12-10 | SEFE Marketing & Trading | Working Student Regulatory Affairs | https://www.linkedin.com/jobs/view/4499852037/ | D (same role as 4499845244)
+2026-12-10 | GIZ | Praktikant*in im Projekt Stärkung der globalen Gesundheitspolitik | https://www.linkedin.com/jobs/view/4500096618/ | C
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r | https://www.linkedin.com/jobs/view/4497455292/ | skipped (university SHK, not target sector)
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r SHK_MePraWi_PAL_2027 | https://www.linkedin.com/jobs/view/4497443798/ | skipped (university SHK, not target sector)
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r SHK OHISB | https://www.linkedin.com/jobs/view/4497450440/ | skipped (university SHK, not target sector)
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r Schreiber2027 | https://www.linkedin.com/jobs/view/4497446541/ | skipped (university SHK, not target sector)
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r Petzoldt2027 | https://www.linkedin.com/jobs/view/4497441853/ | skipped (university SHK, not target sector)
+2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r SHK_2027_Craft Interactions | https://www.linkedin.com/jobs/view/4497445749/ | skipped (university SHK, not target sector)
