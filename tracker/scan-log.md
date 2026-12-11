@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-11
+Sources checked: 15 (unreachable: no cloud browser and LinkedIn fetches needed approval that was not given, so most web sources were search only. Deloitte posting read from the Deloitte job page. msg posting evaluated from the LinkedIn alert only. ECFR job pages read directly, nothing open. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, GMF search only, nothing new. Gmail: 9 LinkedIn alerts in the last 2 days, 6 already seen, 3 new postings)
+New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
+Skipped as irrelevant or closed: 3
+Highlights: none. msg Werkstudent Public Affairs Public Sector C (58), Deloitte Praktikant Public Sector D (49)
+
 ## 2026-12-10
 Sources checked: 15 (unreachable: no cloud browser and new web fetches needed approval that was not given, so every web source was search only. SEFE and GIZ postings evaluated from the LinkedIn alerts only. GIZ Praktikum Sektorvorhaben Frieden und Sicherheit, Katastrophenrisikomanagement still unreadable (unjobs blocked), not logged as seen. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, ECFR, GMF search only, nothing new. Gmail: 11 LinkedIn alerts in the last 2 days, 5 already seen, 9 new postings)
 New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
@@ -222,3 +228,8 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r Schreiber2027 | https://www.linkedin.com/jobs/view/4497446541/ | skipped (university SHK, not target sector)
 2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r Petzoldt2027 | https://www.linkedin.com/jobs/view/4497441853/ | skipped (university SHK, not target sector)
 2026-12-10 | Freie Universität Berlin | Stud. Beschäftigte*r SHK_2027_Craft Interactions | https://www.linkedin.com/jobs/view/4497445749/ | skipped (university SHK, not target sector)
+2026-12-11 | Deloitte | Praktikant Public Sector | https://www.linkedin.com/jobs/view/4500479431/ | D
+2026-12-11 | msg | Werkstudent Public Affairs Public Sector | https://www.linkedin.com/jobs/view/4499351026/ | C
+2026-12-11 | ZEIT Verlagsgruppe | Praktikum Veranstaltungsmanagement und Social Media Studio ZX | LinkedIn alert 10 Dec 2026 | skipped (events and social media)
+2026-12-11 | ECFR | Working Student ReOrder Project | https://ecfr.jobs.personio.com/job/2189133 | skipped (old posting, not on ECFR jobs list)
+2026-12-11 | ECFR | Programme Advocacy & Coordination Intern MENA | https://ecfr.jobs.personio.com/job/2612847 | skipped (deadline passed May 2026)
