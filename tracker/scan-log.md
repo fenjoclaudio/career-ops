@@ -11,6 +11,12 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-14
+Sources checked: 15 (unreachable: no cloud browser, so most web sources were search only. SWP karriere page, GPPi, DGAP and the AA vacancy list loaded. SWP: only the IT-Engineer post, no internships. GPPi, DGAP: no vacancies. AA vacancy list shows no open vacancies. New AA vacancy 2812684 found by search but unreadable, not logged as seen so the next scan retries. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts since the last scan with 3 new postings)
+New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
+Skipped as irrelevant: 3
+Highlights: none
+
 ## 2026-12-11
 Sources checked: 15 (unreachable: no cloud browser and LinkedIn fetches needed approval that was not given, so most web sources were search only. Deloitte posting read from the Deloitte job page. msg posting evaluated from the LinkedIn alert only. ECFR job pages read directly, nothing open. SWP, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, GPPi, GMF search only, nothing new. Gmail: 9 LinkedIn alerts in the last 2 days, 6 already seen, 3 new postings)
 New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
@@ -233,3 +239,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-11 | ZEIT Verlagsgruppe | Praktikum Veranstaltungsmanagement und Social Media Studio ZX | LinkedIn alert 10 Dec 2026 | skipped (events and social media)
 2026-12-11 | ECFR | Working Student ReOrder Project | https://ecfr.jobs.personio.com/job/2189133 | skipped (old posting, not on ECFR jobs list)
 2026-12-11 | ECFR | Programme Advocacy & Coordination Intern MENA | https://ecfr.jobs.personio.com/job/2612847 | skipped (deadline passed May 2026)
+2026-12-14 | VELUX | Public Affairs Manager | https://www.linkedin.com/jobs/view/4501534568/ | skipped (professional role, corporate public affairs)
+2026-12-14 | BDEW | Referent Digitale Infrastruktur | https://www.linkedin.com/jobs/view/4500159267/ | skipped (professional role, energy and digital infrastructure)
+2026-12-14 | Compass Lexecon | Intern Competition Practice Berlin | https://www.linkedin.com/jobs/view/4468259019/ | skipped (competition economics)
