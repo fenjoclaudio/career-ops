@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-15
+Sources checked: 15, plus the Stellenticket student job boards of the Berlin universities (unreachable: no cloud browser. SWP karriere page, GPPi, DGAP internships, the BPA vacancy page and the Rasmussen Global page loaded, some as copies from 14 Dec. SWP: only the IT-Engineer post. GPPi, DGAP: no vacancies. BPA: no student roles. Rasmussen Global: no listings captured. AA vacancy 2812684 now read. AA vacancy 2808344, Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen" and GIZ Praktikum Frieden und Sicherheit, Katastrophenrisikomanagement still unreadable. Körber-Stiftung "Studentische Aushilfe Internationale Politik" (Stellenticket 207916) found by search but unreadable, possibly closed, not logged as seen so the next scan retries. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, McKinsey, adelphi, ECFR, GMF search only, nothing new. Gmail: 1 new LinkedIn alert with 1 new posting)
+New relevant postings: 3 (A: 0, B: 1, C or lower: 2)
+Skipped as irrelevant, closed or not eligible: 6
+Highlights:
+- B (77) dena Werkstudent Internationale Kooperationen mit Fokus MENA Region, about 20 h, start ASAP, no deadline stated, published 14 Dec 2026
+
 ## 2026-12-14
 Sources checked: 15 (unreachable: no cloud browser, so most web sources were search only. SWP karriere page, GPPi, DGAP and the AA vacancy list loaded. SWP: only the IT-Engineer post, no internships. GPPi, DGAP: no vacancies. AA vacancy list shows no open vacancies. New AA vacancy 2812684 found by search but unreadable, not logged as seen so the next scan retries. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 2 LinkedIn alerts since the last scan with 3 new postings)
 New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
@@ -242,3 +249,12 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-14 | VELUX | Public Affairs Manager | https://www.linkedin.com/jobs/view/4501534568/ | skipped (professional role, corporate public affairs)
 2026-12-14 | BDEW | Referent Digitale Infrastruktur | https://www.linkedin.com/jobs/view/4500159267/ | skipped (professional role, energy and digital infrastructure)
 2026-12-14 | Compass Lexecon | Intern Competition Practice Berlin | https://www.linkedin.com/jobs/view/4468259019/ | skipped (competition economics)
+2026-12-15 | dena | Werkstudent Internationale Kooperationen mit Fokus MENA Region | https://stellenticket.tu-berlin.de/en/job-offers/209337 | B
+2026-12-15 | DHL Group | Vollzeit-Praktikum Unternehmenslobbying/Public Affairs | https://stellenticket.tu-berlin.de/en/job-offers/209279 | C
+2026-12-15 | enervis energy advisors | Werkstudent:in Strategie & Politik | https://stellenticket.tu-berlin.de/en/job-offers/209302 | D
+2026-12-15 | BG BAU | Werkstudent Beschwerdemanagement und Gewaltprävention | https://www.linkedin.com/jobs/view/4501754952/ | skipped (not target sector)
+2026-12-15 | Auswärtiges Amt | Fremdsprachenassistenten Deutsch und Englisch (04-2027, vacancy 2812684) | https://www.auswaertiges-amt.de/de/karriere/stellenanzeigen/2812684-2812684 | skipped (permanent secretarial career, vocational qualification or office experience required)
+2026-12-15 | Büro Chantal Kopf MdB | Studentische Mitarbeit Social Media und digitale politische Kommunikation | https://chantal-kopf.de/2026/10/stellenausschreibung-studentischen-mitarbeiterin-fuer-social-media-und-digitale-politische-kommunikation/ | skipped (deadline passed 11 Nov 2026)
+2026-12-15 | VENRO | Studentische Mitarbeit Stabsstelle Kommunikation | https://stellenticket.tu-berlin.de/en/job-offers/208576 | skipped (deadline passed 27 Nov 2026)
+2026-12-15 | Senat der Wirtschaft Deutschland | Studentische Hilfskraft Hauptstadtbüro | https://stellenticket.fu-berlin.de/stellenangebote/208844 | skipped (deadline passed 7 Dec 2026)
+2026-12-15 | SPD-Bundestagsfraktion | Studentische Aushilfen (Initiativbewerbung) | https://www.spdfraktion.de/stellenangebote | skipped (open pool, no specific vacancy)
