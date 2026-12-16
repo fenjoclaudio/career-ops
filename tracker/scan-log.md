@@ -11,6 +11,14 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-16
+Sources checked: 15, plus Stellenticket and StepStone (unreachable: no cloud browser and several fetches needed approval that was not given. SWP karriere page and DGAP jobs list not readable, search only. SWP internship page loaded only as an old copy. GPPi loaded: no vacancies. DBwV posting read from StepStone, Ramboll from a copy on freehire.me. Bundeskanzleramt, AA, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 4 new LinkedIn alerts with 5 new postings)
+Not logged as seen so the next scan retries: DBwV "Werkstudent (m/w/d)" (https://www.linkedin.com/jobs/view/4502269498/), DGAP "Studentische Hilfskraft im Zentrum Sicherheit und Verteidigung" (https://dgap.org/de/dgap/jobs/studentische-hilfskraft-im-zentrum-sicherheit-und-verteidigung-m-w-d, date unknown, may be old), Körber-Stiftung "Studentische Aushilfe Internationale Politik" (Stellenticket 207916), "Zwei studentische Hilfskräfte im Programm Cybersecurity (Remote)" (Stellenticket 208110), Stellenticket 208470, AA vacancy 2808344, Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen"
+New relevant postings: 2 (A: 0, B: 1, C or lower: 1)
+Skipped as irrelevant or closed: 3
+Highlights:
+- B (77) Deutscher BundeswehrVerband Studentische Hilfskraft Politik, 15 to 20 h, no deadline stated, posted about 11 Dec 2026
+
 ## 2026-12-15
 Sources checked: 15, plus the Stellenticket student job boards of the Berlin universities (unreachable: no cloud browser. SWP karriere page, GPPi, DGAP internships, the BPA vacancy page and the Rasmussen Global page loaded, some as copies from 14 Dec. SWP: only the IT-Engineer post. GPPi, DGAP: no vacancies. BPA: no student roles. Rasmussen Global: no listings captured. AA vacancy 2812684 now read. AA vacancy 2808344, Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen" and GIZ Praktikum Frieden und Sicherheit, Katastrophenrisikomanagement still unreadable. Körber-Stiftung "Studentische Aushilfe Internationale Politik" (Stellenticket 207916) found by search but unreadable, possibly closed, not logged as seen so the next scan retries. Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, McKinsey, adelphi, ECFR, GMF search only, nothing new. Gmail: 1 new LinkedIn alert with 1 new posting)
 New relevant postings: 3 (A: 0, B: 1, C or lower: 2)
@@ -258,3 +266,9 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-15 | VENRO | Studentische Mitarbeit Stabsstelle Kommunikation | https://stellenticket.tu-berlin.de/en/job-offers/208576 | skipped (deadline passed 27 Nov 2026)
 2026-12-15 | Senat der Wirtschaft Deutschland | Studentische Hilfskraft Hauptstadtbüro | https://stellenticket.fu-berlin.de/stellenangebote/208844 | skipped (deadline passed 7 Dec 2026)
 2026-12-15 | SPD-Bundestagsfraktion | Studentische Aushilfen (Initiativbewerbung) | https://www.spdfraktion.de/stellenangebote | skipped (open pool, no specific vacancy)
+2026-12-16 | Deutscher BundeswehrVerband | Studentische Hilfskraft Politik | https://www.stepstone.de/stellenangebote--Studentische-Hilfskraft-m-w-x-Politik-10963-Berlin-Deutscher-Bundeswehr-Verband-e-V-Interessenvertretung-aller-Soldaten--14899456-inline.html | B
+2026-12-16 | Deutscher BundeswehrVerband | Studentische Hilfskraft | https://www.linkedin.com/jobs/view/4502270502/ | B (very likely the same role as StepStone 14899456)
+2026-12-16 | Ramboll | Werkstudent:in Public Sector Beratung | https://www.linkedin.com/jobs/view/4501988900/ | C
+2026-12-16 | fiskaly | International Public Affairs Lead | https://www.linkedin.com/jobs/view/4499342887/ | skipped (senior professional role)
+2026-12-16 | u-institut | Projektassistenz mit Schwerpunkt Berichtswesen | https://www.linkedin.com/jobs/view/4500356611/ | skipped (project admin and reporting, no policy content in the title)
+2026-12-16 | DGAP | Studentische Hilfskraft Projekt The Political Economy of Europe's Clean Industrial Transformation (40-2026) | https://freehire.me/jobs/studentische-hilfskraft-fur-das-projekt-the-political-economy-of-europe-s-clean-industrial-transformation-m-w-d-deutsche-gesellschaft-fur-auswartige-politik-e-v-sv4qrc7p | skipped (deadline passed 6 Dec 2026)
