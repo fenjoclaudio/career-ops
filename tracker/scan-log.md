@@ -11,6 +11,14 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-17
+Sources checked: 15, plus Stellenticket, StepStone, Glassdoor and parlamentjobs.de (unreachable: no cloud browser, and fetches of pages not found by search needed approval that was not given. SWP karriere page loaded as a copy from 16 Dec: only the IT-Engineer post, no internships. GPPi loaded: no vacancies. Rolls-Royce read from a 3 Dec copy on freehire.me, Giesecke+Devrient from workingstudentjobs.de, Elevion from a 7 Dec StepStone copy. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, DGAP, ECFR, GMF search only, nothing new. Gmail: 6 new LinkedIn alerts with 8 new postings)
+Not logged as seen so the next scan retries: VDI/VDE-IT "Werkstudent Forschung & Innovation für Cybersicherheit" (https://www.linkedin.com/jobs/view/4501481869/), Deutsche Bank "Praktikum Government & Public Affairs 2027" (StepStone 14603743), 50Hertz "Working Student Energy Policy / Public Affairs" (https://career.50hertz.com/offer/working-student-energy-policy-publi/13a53b01-b835-4c63-b5ee-b838f53ee26b, undated copy), DBwV "Werkstudent (m/w/d)" (https://www.linkedin.com/jobs/view/4502269498/), DGAP "Studentische Hilfskraft im Zentrum Sicherheit und Verteidigung", Körber-Stiftung (Stellenticket 207916), "Zwei studentische Hilfskräfte im Programm Cybersecurity (Remote)" (Stellenticket 208110), Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen". Not retried today: Stellenticket 208470, AA vacancy 2808344
+New relevant postings: 4 (A: 0, B: 1, C or lower: 3)
+Skipped as irrelevant, closed or wrong timing: 12
+Highlights:
+- B (75) Rolls-Royce Deutschland Werksstudent Government Relations Berlin Office, 10 to 18 h, start immediately, no deadline stated, posted 27 Sep 2026 and updated 1 Dec, check that it is still open
+
 ## 2026-12-16
 Sources checked: 15, plus Stellenticket and StepStone (unreachable: no cloud browser and several fetches needed approval that was not given. SWP karriere page and DGAP jobs list not readable, search only. SWP internship page loaded only as an old copy. GPPi loaded: no vacancies. DBwV posting read from StepStone, Ramboll from a copy on freehire.me. Bundeskanzleramt, AA, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 4 new LinkedIn alerts with 5 new postings)
 Not logged as seen so the next scan retries: DBwV "Werkstudent (m/w/d)" (https://www.linkedin.com/jobs/view/4502269498/), DGAP "Studentische Hilfskraft im Zentrum Sicherheit und Verteidigung" (https://dgap.org/de/dgap/jobs/studentische-hilfskraft-im-zentrum-sicherheit-und-verteidigung-m-w-d, date unknown, may be old), Körber-Stiftung "Studentische Aushilfe Internationale Politik" (Stellenticket 207916), "Zwei studentische Hilfskräfte im Programm Cybersecurity (Remote)" (Stellenticket 208110), Stellenticket 208470, AA vacancy 2808344, Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen"
@@ -272,3 +280,19 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-16 | fiskaly | International Public Affairs Lead | https://www.linkedin.com/jobs/view/4499342887/ | skipped (senior professional role)
 2026-12-16 | u-institut | Projektassistenz mit Schwerpunkt Berichtswesen | https://www.linkedin.com/jobs/view/4500356611/ | skipped (project admin and reporting, no policy content in the title)
 2026-12-16 | DGAP | Studentische Hilfskraft Projekt The Political Economy of Europe's Clean Industrial Transformation (40-2026) | https://freehire.me/jobs/studentische-hilfskraft-fur-das-projekt-the-political-economy-of-europe-s-clean-industrial-transformation-m-w-d-deutsche-gesellschaft-fur-auswartige-politik-e-v-sv4qrc7p | skipped (deadline passed 6 Dec 2026)
+2026-12-17 | Rolls-Royce Deutschland | Werksstudent Government Relations Berlin Office | https://freehire.me/jobs/werksstudent-government-relations-berlin-office-m-w-d-rolls-royce-deutschland-ltd-co-kg-atarosop | B
+2026-12-17 | Giesecke+Devrient | Werkstudent Government Relations | https://www.linkedin.com/jobs/view/4501468794/ | C
+2026-12-17 | Gauly Advisors | Praktikum Public Affairs & Government Relations Berlin (ab August 2027) | https://gauly-advisors.jobs.personio.de/job/129279 | C
+2026-12-17 | Elevion | Praktikant/Werkstudent Public Affairs | https://www.stepstone.de/stellenangebote--Praktikant-Werkstudent-m-w-d-Public-Affairs-Berlin-Elevion-GmbH--14845468-inline.html | C
+2026-12-17 | PwC Deutschland | Praktikant Public Sector Consulting: Digitale Infrastrukturen | https://www.linkedin.com/jobs/view/4487916394/ | skipped (digital infrastructure, not target content)
+2026-12-17 | PwC Deutschland | Werkstudent Subsidy Advice Financing Investment and innovative Projects | https://www.linkedin.com/jobs/view/4487916306/ | skipped (subsidy advice)
+2026-12-17 | Sopra Steria | (Associate) Consultant Relations Public Sector | https://www.linkedin.com/jobs/view/4502699764/ | skipped (permanent professional role)
+2026-12-17 | Sopra Steria Custom Software Solutions | (Associate) Consultant Relations Public Sector | https://www.linkedin.com/jobs/view/4500793709/ | skipped (duplicate of 4502699764)
+2026-12-17 | VDI/VDE Innovation + Technik | Werkstudent Forschung & Innovation für Quantenkommunikation | https://www.linkedin.com/jobs/view/4501490530/ | skipped (technology funding, not target sector)
+2026-12-17 | Klenk & Hoursch | Praktikant Public Affairs Berlin, ab April 2027 | https://www.stepstone.de/stellenangebote--Praktikant-Public-Affairs-m-w-d-Berlin-ab-April-2027-Berlin-Klenk-Hoursch-AG--14835543-inline.html | skipped (internship series is full-time, clashes with the semester)
+2026-12-17 | Klenk & Hoursch | Praktikant Public Affairs Berlin | https://klenk-hoursch-ag.jobs.personio.de/job/883776?language=de | skipped (full-time, clashes with the semester)
+2026-12-17 | RWE | Werkstudent Government Relations / Political Affairs | https://www.rwe.com/en/rwe-careers-portal/job-offers/details/?id=91094-de_DE&jobPipeline=CMS_Jobsearch | skipped (no longer available)
+2026-12-17 | E.ON | Werkstudent Political Affairs | https://jobs.eon.com/job/Berlin-Werkstudent-Political-Affairs-w_m_d/244489 | skipped (deadline passed 17 Jun 2026)
+2026-12-17 | Democracy Reporting International | HR & Administration Intern | https://democracy-reporting.jobs.personio.de/job/2763900 | skipped (HR, deadline passed)
+2026-12-17 | Norwegian Refugee Council | Digital ICLA Intern | https://stellenticket.tu-berlin.de/en/job-offers/207038 | skipped (digital communications, deadline passed 21 Sep 2026)
+2026-12-17 | Berghof Foundation | Intern | https://berghof-foundation-operations-ggmbh.jobs.personio.de/job/2201329 | skipped (deadline passed Jul 2025)
