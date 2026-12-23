@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-23
+Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. Bitkom traineeship read only from a stored copy of an earlier edition on remotely.de. SWP karriere page loaded as a copy from 22 Dec: only the IT-Engineer post, no internships. GPPi loaded: no vacancies. DGAP internships page loaded as a copy from 22 Dec: no openings. ECFR jobs list only as the old copy from 26 Oct, two older ECFR postings found by search are closed. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, GMF search only, nothing new. Gmail: 3 new LinkedIn alerts with 2 new postings)
+Not logged as seen so the next scan retries: the same list as on 22 Dec (MTU Aero Engines Public Affairs roles, ECFR "Working Student, European Security Programme", Körber-Stiftung, BDSV, 50Hertz, Deutsche Bank, VDI/VDE-IT Cybersicherheit, DGAP SHK Sicherheit und Verteidigung, DGAP Think Tank Lab, GIZ Frieden und Sicherheit, Deutsche Bahn Strategische Sicherheitsbeziehungen). None found open today
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant or closed: 3
+Highlights: none. Bitkom Trainee Public Affairs D (50)
+
 ## 2026-12-22
 Sources checked: 15, plus arbeitnow, workingstudentjobs, JobTeaser and the CareerOS weekly email (unreachable: no cloud browser, and the SWP karriere fetch needed approval that was not given. ECFR jobs page only as an old copy from 26 Oct with only a speculative application. TYTAN read from its recruitee page (undated copy) and an arbeitnow copy from 18 Oct. MTU pages on JobTeaser and workingstudentjobs could not be read. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, SWP, DGAP, GPPi, GMF search only, nothing new. Gmail: 1 new LinkedIn alert with 1 new posting, 1 alert already seen, 1 CareerOS email with 4 matches)
 Not logged as seen so the next scan retries: MTU Aero Engines "Werkstudent im Bereich Public Affairs" and "Werkstudent Public Affairs Office Management KI" (https://www.jobteaser.com/de/job-offers/9b863b2a-4d59-40a5-bd2f-fe5c51e84072-mtu-aero-engines-ag-werkstudent-im-bereich-public-affairs-all-genders, location unknown, may be Munich), ECFR "Working Student, European Security Programme" Berlin (arbeitnow 176088, 289399, 314241, undated copies), Körber-Stiftung "Praktikanten im Bereich Internationale Politik" and "Studentische Aushilfe Internationale Politik", BDSV "Praktikanten", 50Hertz "Working Student Energy Policy / Public Affairs", Deutsche Bank "Praktikum Government & Public Affairs 2027", VDI/VDE-IT "Werkstudent Forschung & Innovation für Cybersicherheit", DGAP "Studentische Hilfskraft im Zentrum Sicherheit und Verteidigung", DGAP "Projekt Assistenz Think Tank Lab", GIZ Praktikum Frieden und Sicherheit, Deutsche Bahn "Praktikum Strategische Sicherheitsbeziehungen"
@@ -344,3 +351,7 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-22 | Deutsche Rentenversicherung Bund | Senior Expert*in Abteilungsstrategie | CareerOS email 21 Dec 2026 | skipped (senior, social insurance)
 2026-12-22 | Hertie School | Student Research Assistant Centre for International Security | https://hertie-school.dvinci-easy.com/en/p/en/jobs/81001/student-research-assistant-centre-for-international-security-gn-part-time-up-to-15-hoursweek | skipped (deadline passed Oct 2025)
 2026-12-22 | Quantum Systems | Working Student Strategic Communications | https://jobs.dukecapitalpartners.duke.edu/companies/quantum-systems-2/jobs/81192128-working-student-strategic-communications-m-f-d | skipped (no longer accepting applications)
+2026-12-23 | Bitkom | Trainee Public Affairs | https://www.linkedin.com/jobs/view/4503108398/ | D
+2026-12-23 | Prognos AG | Studentische Aushilfe Klima und Klimaanpassung | https://www.linkedin.com/jobs/view/4502890022/ | skipped (climate adaptation, not target content)
+2026-12-23 | ECFR | Working Student Project Support | https://ecfr.jobs.personio.com/job/2605617 | skipped (deadline passed Apr 2026)
+2026-12-23 | ECFR | Programme Coordinator Asia | https://ecfr.jobs.personio.de/job/2674125 | skipped (full-time professional role, deadline passed Jun 2026)
