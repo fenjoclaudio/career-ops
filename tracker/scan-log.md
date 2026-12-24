@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-24
+Sources checked: 15 (unreachable: no cloud browser, and the SWP karriere fetch needed approval that was not given. GIZ multilateral posting read from a workingstudentjobs.de copy, the GIZ EU posting only from an expired 2024 edition on untalent.org. adelphi ICAP internship read from careers.adelphi.de. SWP, DGAP, GPPi, ECFR and GMF search only, results already seen. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global search only, nothing new. Gmail: 6 new LinkedIn alerts with 2 new postings, 1 alert already seen)
+Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
+New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
+Skipped as irrelevant or already seen: 2
+Highlights: none. GIZ Praktikum Multilaterale Entwicklungspolitik C (60), GIZ Praktikum EU-Entwicklungspolitik C (55)
+
 ## 2026-12-23
 Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. Bitkom traineeship read only from a stored copy of an earlier edition on remotely.de. SWP karriere page loaded as a copy from 22 Dec: only the IT-Engineer post, no internships. GPPi loaded: no vacancies. DGAP internships page loaded as a copy from 22 Dec: no openings. ECFR jobs list only as the old copy from 26 Oct, two older ECFR postings found by search are closed. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, GMF search only, nothing new. Gmail: 3 new LinkedIn alerts with 2 new postings)
 Not logged as seen so the next scan retries: the same list as on 22 Dec (MTU Aero Engines Public Affairs roles, ECFR "Working Student, European Security Programme", Körber-Stiftung, BDSV, 50Hertz, Deutsche Bank, VDI/VDE-IT Cybersicherheit, DGAP SHK Sicherheit und Verteidigung, DGAP Think Tank Lab, GIZ Frieden und Sicherheit, Deutsche Bahn Strategische Sicherheitsbeziehungen). None found open today
@@ -355,3 +362,6 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-23 | Prognos AG | Studentische Aushilfe Klima und Klimaanpassung | https://www.linkedin.com/jobs/view/4502890022/ | skipped (climate adaptation, not target content)
 2026-12-23 | ECFR | Working Student Project Support | https://ecfr.jobs.personio.com/job/2605617 | skipped (deadline passed Apr 2026)
 2026-12-23 | ECFR | Programme Coordinator Asia | https://ecfr.jobs.personio.de/job/2674125 | skipped (full-time professional role, deadline passed Jun 2026)
+2026-12-24 | GIZ | Praktikant*in im Sektorvorhaben Multilaterale Entwicklungspolitik | https://www.linkedin.com/jobs/view/4505195595/ | C
+2026-12-24 | GIZ | Praktikant*in im Sektorvorhaben EU-Entwicklungspolitik | https://www.linkedin.com/jobs/view/4505400205/ | C
+2026-12-24 | adelphi | Intern Carbon Markets & Pricing / ICAP Secretariat | https://careers.adelphi.de/jobposting/1395695c774cabf37ea682e6f85a7bb8cc359504 | skipped (full-time, carbon pricing)
