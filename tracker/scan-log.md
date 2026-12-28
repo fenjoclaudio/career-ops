@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-28
+Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. GIZ posting read from a freehire.me copy of 26 Dec. Scholz & Friends graded from the alert only. SWP karriere page loaded as a copy from 28 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Three older Stellenticket posts found by search are closed. Gmail: 8 LinkedIn alert threads since the last scan, 4 new postings, the rest already seen)
+Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
+New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
+Skipped as irrelevant, senior, duplicate or closed: 7
+Highlights: none. GIZ Praktikum Katastrophenrisikomanagement D (48), Scholz & Friends Intern European Affairs D (52, provisional)
+
 ## 2026-12-24
 Sources checked: 15 (unreachable: no cloud browser, and the SWP karriere fetch needed approval that was not given. GIZ multilateral posting read from a workingstudentjobs.de copy, the GIZ EU posting only from an expired 2024 edition on untalent.org. adelphi ICAP internship read from careers.adelphi.de. SWP, DGAP, GPPi, ECFR and GMF search only, results already seen. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global search only, nothing new. Gmail: 6 new LinkedIn alerts with 2 new postings, 1 alert already seen)
 Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
@@ -365,3 +372,12 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-24 | GIZ | Praktikant*in im Sektorvorhaben Multilaterale Entwicklungspolitik | https://www.linkedin.com/jobs/view/4505195595/ | C
 2026-12-24 | GIZ | Praktikant*in im Sektorvorhaben EU-Entwicklungspolitik | https://www.linkedin.com/jobs/view/4505400205/ | C
 2026-12-24 | adelphi | Intern Carbon Markets & Pricing / ICAP Secretariat | https://careers.adelphi.de/jobposting/1395695c774cabf37ea682e6f85a7bb8cc359504 | skipped (full-time, carbon pricing)
+2026-12-28 | GIZ | Praktikant*in im Katastrophenrisikomanagement (V000065825) | https://www.linkedin.com/jobs/view/4506108817/ | D
+2026-12-28 | Scholz & Friends | Intern European Affairs & International Communications | https://www.linkedin.com/jobs/view/4503591903/ | D (provisional, posting unread)
+2026-12-28 | TYTAN Technologies | Market Strategy Analyst | https://www.linkedin.com/jobs/view/4503847290/ | skipped (full-time professional role, consulting or banking experience required)
+2026-12-28 | Bitdefender | Business Development Manager Government Affairs & Public Sector Germany | https://www.linkedin.com/jobs/view/4444418367/ | skipped (senior sales role)
+2026-12-28 | Caspar Health | (Senior) Manager Public & Governmental Affairs | https://www.linkedin.com/jobs/view/4503595134/ | skipped (senior professional role, health)
+2026-12-28 | SEFE Marketing & Trading | Working Student Regulatory Affairs | https://www.linkedin.com/jobs/view/4503839816/ | skipped (repost of the D evaluated on 10 Dec)
+2026-12-28 | Agora Think Tanks | Student Assistant Training Programmes | https://stellenticket.tu-berlin.de/en/job-offers/202711 | skipped (deadline passed Apr 2026)
+2026-12-28 | PIK | Student Research Assistant Communications | https://stellenticket.tu-berlin.de/en/job-offers/205842 | skipped (deadline passed Aug 2026)
+2026-12-28 | Weizenbaum Institute | Student assistants from the social sciences | https://stellenticket.tu-berlin.de/en/job-offers/203947 | skipped (deadline passed May 2026)
