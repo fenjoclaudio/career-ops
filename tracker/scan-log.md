@@ -12,7 +12,7 @@ Highlights: one line per A or B posting
 ```
 
 ## 2026-12-28
-Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. GIZ posting read from a freehire.me copy of 26 Dec. Scholz & Friends graded from the alert only. SWP karriere page loaded as a copy from 28 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Three older Stellenticket posts found by search are closed. Gmail: 8 LinkedIn alert threads since the last scan, 4 new postings, the rest already seen)
+Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. GIZ posting read from a freehire.me copy of 26 Dec. Scholz & Friends graded from the alert only. SWP karriere page loaded as a copy from 28 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Three older Stellenticket posts found by search are closed. Gmail: 8 LinkedIn alert threads since the last scan, 6 new postings, the rest already seen)
 Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
 New relevant postings: 2 (A: 0, B: 0, C or lower: 2)
 Skipped as irrelevant, senior, duplicate or closed: 7
