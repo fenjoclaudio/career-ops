@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-29
+Sources checked: 15 (unreachable: no cloud browser. SWP karriere page loaded as a copy from 29 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. CPC Analytics careers page loaded as a copy from 27 Dec: no open positions. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 4 LinkedIn alert threads since the last scan, all already seen postings, plus 1 CareerOS email with 4 matches)
+Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant, senior, closed or wrong location: 12
+Highlights: none. CPC Analytics Junior Policy Consultant D (45, provisional, posting unread)
+
 ## 2026-12-28
 Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not given. GIZ posting read from a freehire.me copy of 26 Dec. Scholz & Friends graded from the alert only. SWP karriere page loaded as a copy from 28 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Three older Stellenticket posts found by search are closed. Gmail: 8 LinkedIn alert threads since the last scan, 6 new postings, the rest already seen)
 Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
@@ -381,3 +388,16 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-28 | Agora Think Tanks | Student Assistant Training Programmes | https://stellenticket.tu-berlin.de/en/job-offers/202711 | skipped (deadline passed Apr 2026)
 2026-12-28 | PIK | Student Research Assistant Communications | https://stellenticket.tu-berlin.de/en/job-offers/205842 | skipped (deadline passed Aug 2026)
 2026-12-28 | Weizenbaum Institute | Student assistants from the social sciences | https://stellenticket.tu-berlin.de/en/job-offers/203947 | skipped (deadline passed May 2026)
+2026-12-29 | CPC Analytics | Junior Policy Consultant | CareerOS email 28 Dec 2026 (https://cpc-analytics.com/careers/) | D (provisional, posting unread)
+2026-12-29 | m2g-Consult | Management/ Senior Consultant Smart Energy & Smart Metering | CareerOS email 28 Dec 2026 | skipped (senior, smart metering)
+2026-12-29 | DRIVE Consulting | Senior Consultant Fabrikplanung & Produktionsstrategie | CareerOS email 28 Dec 2026 | skipped (senior, Munich)
+2026-12-29 | Inverto | Senior Consultant Procurement / Supply Chain Management | CareerOS email 28 Dec 2026 | skipped (senior, Copenhagen)
+2026-12-29 | BMWE | Sachbearbeiter Nachwuchskräfte (Interamt 1512413) | https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Stellenausschreibungen/20261213-nachwuchskraefte.html | skipped (for HS Bund trainees, deadline passed 13 Dec 2026)
+2026-12-29 | European Centre of Excellence for Civilian Crisis Management | Political Assistant | https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Europaeisches-Kompetenzzentrum-fuer-Ziviles-Krisenmanagement-e-V/2025/09/6201833.html | skipped (deadline passed Sep 2025)
+2026-12-29 | European Centre of Excellence for Civilian Crisis Management | Junior Policy Officer Civilian Crisis Management | https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Europaeisches-Kompetenzzentrum-fuer-Ziviles-Krisenmanagement-e-V/2025/08/6180983.html | skipped (deadline passed Sep 2025)
+2026-12-29 | Engagement Global | Praktikant*innen Pool 2026 | https://karriere.engagement-global.de/v1/jobposting/b964ccc123d4d4ce159bdcdecdc5b7dcfc54d02b/export/pdf | skipped (39 h, mainly Bonn, development education)
+2026-12-29 | ISDC | Student Administrative Assistant | https://isdc.jobs.personio.de/job/2606645 | skipped (admin, deadline passed May 2026)
+2026-12-29 | McKinsey | Fellow Intern McKinsey Digital | https://mckinsey.com/careers/search-jobs/jobs/fellowintern-mckinseydigital-58527 | skipped (digital practice, generic Fellow Intern already evaluated)
+2026-12-29 | McKinsey | Praktikum als Fellow Intern Tech & AI | https://www.mckinsey.com/careers/search-jobs/jobs/praktikumalsfellowintern-techaimwd-100608 | skipped (tech and AI practice)
+2026-12-29 | McKinsey | Praktikum als Fellow Intern Tech & AI | https://www.mckinsey.com/careers/search-jobs/jobs/praktikumalsfellowintern-techaimwd-112750 | skipped (tech and AI practice)
+2026-12-29 | McKinsey | Fellow Intern Operations | https://www.mckinsey.com/careers/search-jobs/jobs/fellowintern-operations-113233 | skipped (operations practice)
