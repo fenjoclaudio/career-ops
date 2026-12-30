@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-30
+Sources checked: 15 (unreachable: no cloud browser, and fetches of AA, BMVg, BND, adelphi and other pages not found by search were not attempted or needed approval. SWP karriere page loaded: only the IT-Engineer post, no internships. GPPi jobs page loaded: no vacancies. DGAP internships page loaded as a copy from 29 Dec: no internships. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 3 LinkedIn alert threads since the last scan, 3 new links: DBwV reposted its Werkstudent and SHK roles under new LinkedIn IDs (same B role already evaluated on 16 Dec, still open), plus 1 senior role)
+Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
+New relevant postings: 0 (A: 0, B: 0, C or lower: 0)
+Skipped as irrelevant, senior, closed, duplicate or wrong location: 11
+Highlights: none
+
 ## 2026-12-29
 Sources checked: 15 (unreachable: no cloud browser. SWP karriere page loaded as a copy from 29 Dec: only the IT-Engineer post, no internships. GPPi and DGAP internships pages loaded: no vacancies. CPC Analytics careers page loaded as a copy from 27 Dec: no open positions. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 4 LinkedIn alert threads since the last scan, all already seen postings, plus 1 CareerOS email with 4 matches)
 Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
@@ -401,3 +408,14 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-29 | McKinsey | Praktikum als Fellow Intern Tech & AI | https://www.mckinsey.com/careers/search-jobs/jobs/praktikumalsfellowintern-techaimwd-100608 | skipped (tech and AI practice)
 2026-12-29 | McKinsey | Praktikum als Fellow Intern Tech & AI | https://www.mckinsey.com/careers/search-jobs/jobs/praktikumalsfellowintern-techaimwd-112750 | skipped (tech and AI practice)
 2026-12-29 | McKinsey | Fellow Intern Operations | https://www.mckinsey.com/careers/search-jobs/jobs/fellowintern-operations-113233 | skipped (operations practice)
+2026-12-30 | Deutscher BundeswehrVerband | Werkstudent (m/w/d) | https://www.linkedin.com/jobs/view/4506696624/ | skipped (repost of the B role already evaluated on 16 Dec)
+2026-12-30 | Deutscher BundeswehrVerband | Studentische Hilfskraft (m/w/x) | https://www.linkedin.com/jobs/view/4506689947/ | skipped (repost of the B role already evaluated on 16 Dec)
+2026-12-30 | Voi Technology | Senior Public Policy Manager | https://www.linkedin.com/jobs/view/4496792129/ | skipped (senior, micromobility)
+2026-12-30 | interface | Student assistant in the fundraising team | https://stellenticket.fu-berlin.de/de/offers/199520 | skipped (deadline passed Dec 2025, fundraising)
+2026-12-30 | FCDO / British Embassy | Internship (2025 round) | https://www.devex.com/jobs/internship-1331476 | skipped (deadline passed Apr 2025, programme already evaluated)
+2026-12-30 | BAM | Undergraduate Assistant Modelling and Simulation | https://www.arbeitsagentur.de/jobsuche/jobdetail/20354-1628588-1-S | skipped (engineering, deadline passed)
+2026-12-30 | BMG | Studentische Hilfskräfte BMG-2026-005 | https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/S/Stellenausschreibungen/SHK_RS.pdf | skipped (admin, deadline passed Feb 2026)
+2026-12-30 | Münchner Sicherheitskonferenz | Werkstudent Veranstaltungssicherheit | https://www.arbeitnow.com/jobs/companies/stiftung-munchner-sicherheitskonferenz-gemeinnutzige/werkstudent-im-bereich-veranstaltungssicherheit-munchen-399486 | skipped (Munich, event security)
+2026-12-30 | Münchner Sicherheitskonferenz | Werkstudent Veranstaltungssicherheit (older copy) | https://www.arbeitnow.com/jobs/companies/stiftung-munchner-sicherheitskonferenz-gemeinnutzige/werkstudent-im-bereich-veranstaltungssicherheit-munchen-254828 | skipped (Munich, event security)
+2026-12-30 | Münchner Sicherheitskonferenz | Werkstudent Partnerships Development | https://www.arbeitnow.com/jobs/companies/stiftung-munchner-sicherheitskonferenz-gemeinnutzige/werkstudentin-im-bereich-partnerships-development-in-munchen-46533 | skipped (Munich)
+2026-12-30 | Brunswick Group | Account Director Berlin | https://job-boards.greenhouse.io/brunswickgroup/jobs/8081755002 | skipped (senior)
