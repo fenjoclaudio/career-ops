@@ -11,6 +11,13 @@ Skipped as irrelevant: n
 Highlights: one line per A or B posting
 ```
 
+## 2026-12-31
+Sources checked: 15 (unreachable: no cloud browser, and the LinkedIn fetch needed approval that was not answered. MERICS posting read from the MERICS internship page and its Personio copy. ECFR Berlin Office Events posting on workingstudentjobs could not be read. SWP, DGAP, GPPi, ECFR, GMF, AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi search only, results already seen or closed. Gmail: 7 LinkedIn alert threads since the last scan, 1 new relevant posting (MERICS, in 3 alerts), the rest already seen or senior)
+Not logged as seen so the next scan retries: the same list as on 22 Dec, plus ECFR "Berlin Office Events" (https://www.workingstudentjobs.de/jobs/european-council-on-foreign-relations-berlin-office-events-880e223c). None found open today
+New relevant postings: 1 (A: 0, B: 0, C or lower: 1)
+Skipped as irrelevant, senior, closed or duplicate: 5
+Highlights: none. MERICS Internship Research Program C (60), full-time and Chinese required
+
 ## 2026-12-30
 Sources checked: 15 (unreachable: no cloud browser, and fetches of AA, BMVg, BND, adelphi and other pages not found by search were not attempted or needed approval. SWP karriere page loaded: only the IT-Engineer post, no internships. GPPi jobs page loaded: no vacancies. DGAP internships page loaded as a copy from 29 Dec: no internships. AA, Bundeskanzleramt, BMVg, BND, Interamt, Bund.de, Abgeordnetenbüros, McKinsey, Rasmussen Global, adelphi, ECFR, GMF search only, nothing new. Gmail: 3 LinkedIn alert threads since the last scan, 3 new links: DBwV reposted its Werkstudent and SHK roles under new LinkedIn IDs (same B role already evaluated on 16 Dec, still open), plus 1 senior role)
 Not logged as seen so the next scan retries: the same list as on 22 Dec. None found open today
@@ -419,3 +426,9 @@ Every posting the scan has already looked at, so it is never evaluated twice. On
 2026-12-30 | Münchner Sicherheitskonferenz | Werkstudent Veranstaltungssicherheit (older copy) | https://www.arbeitnow.com/jobs/companies/stiftung-munchner-sicherheitskonferenz-gemeinnutzige/werkstudent-im-bereich-veranstaltungssicherheit-munchen-254828 | skipped (Munich, event security)
 2026-12-30 | Münchner Sicherheitskonferenz | Werkstudent Partnerships Development | https://www.arbeitnow.com/jobs/companies/stiftung-munchner-sicherheitskonferenz-gemeinnutzige/werkstudentin-im-bereich-partnerships-development-in-munchen-46533 | skipped (Munich)
 2026-12-30 | Brunswick Group | Account Director Berlin | https://job-boards.greenhouse.io/brunswickgroup/jobs/8081755002 | skipped (senior)
+2026-12-31 | MERICS | MERICS Internship - Research Program | https://www.linkedin.com/jobs/view/4505083307/ | C
+2026-12-31 | MERICS | MERICS Internship - Communications & Publications / External Relations | https://merics-ggmbh.jobs.personio.de/job/2694131 | skipped (communications and events track, full-time)
+2026-12-31 | Jobster (Jobbird.com) | Public Policy Manager, Public Policy DACH | https://www.linkedin.com/jobs/view/4506202383/ | skipped (repost of 4502972529, professional role)
+2026-12-31 | Brunswick Group | Berlin role in alert | https://www.linkedin.com/jobs/view/4409950261/ | skipped (senior agency role)
+2026-12-31 | DGAP | Project Assistant Eastern Partnership Think Tank Network | https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Deutsche-Gesellschaft-fuer-Auswaertige-Politik-e-V/2025/07/6117542.html | skipped (deadline passed Aug 2025)
+2026-12-31 | DGAP | Posting on service.bund.de (Jul 2025) | https://www.service.bund.de/IMPORTE/Stellenangebote/editor/Deutsche-Gesellschaft-fuer-Auswaertige-Politik-e-V/2025/07/6117564.html | skipped (Jul 2025 edition, closed)
